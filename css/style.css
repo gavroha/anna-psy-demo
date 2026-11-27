@@ -7,6 +7,7 @@
   --ink-2: #565c4e;
   --line: #d3c3a2;
   --stamp: #ac3a2b;
+  --stamp-deep: #9c3123;
   --ochre: #c98a2e;
   --note: #efd9a4;
   --sage: #dfe4cf;
@@ -58,7 +59,7 @@ a { color: inherit; }
   padding: 10px 14px;
   background: var(--card);
   color: var(--ink);
-  font-size: 12px;
+  font-size: 13px;
   text-decoration: none;
   border: 1px solid var(--line);
 }
@@ -83,7 +84,7 @@ a { color: inherit; }
 }
 
 .masthead__mark {
-  font-size: 12px;
+  font-size: 12.5px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: rgba(244, 236, 217, 0.78);
@@ -94,7 +95,7 @@ a { color: inherit; }
   display: flex;
   gap: 24px;
   margin-left: auto;
-  font-size: 12px;
+  font-size: 12.5px;
   letter-spacing: 0.06em;
 }
 
@@ -108,21 +109,6 @@ a { color: inherit; }
 .masthead__nav a:hover {
   color: var(--paper);
   border-color: rgba(244, 236, 217, 0.4);
-}
-
-.masthead__cta {
-  font-size: 12px;
-  letter-spacing: 0.05em;
-  text-decoration: none;
-  color: var(--paper);
-  border: 1px solid rgba(244, 236, 217, 0.38);
-  padding: 8px 14px;
-  white-space: nowrap;
-  transition: background 0.18s ease, border-color 0.18s ease;
-}
-.masthead__cta:hover {
-  background: rgba(244, 236, 217, 0.1);
-  border-color: rgba(244, 236, 217, 0.7);
 }
 
 /* ---------- the sheet ---------- */
@@ -153,7 +139,7 @@ a { color: inherit; }
 .hero__lead { max-width: 560px; }
 
 .label {
-  font-size: 11px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   color: var(--ink-2);
@@ -198,7 +184,7 @@ h1 {
   border-radius: 1px;
   padding: 15px 22px;
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 13.5px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
@@ -210,10 +196,10 @@ h1 {
 }
 .btn:active { transform: translateY(1px); }
 
-.btn--sm { padding: 11px 15px; font-size: 11px; }
+.btn--sm { padding: 11px 15px; font-size: 12.5px; }
 
 .link-quiet {
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--ink-2);
   text-decoration: none;
   border-bottom: 1px solid var(--line);
@@ -241,7 +227,7 @@ h1 {
   gap: 12px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--ink-2);
@@ -249,7 +235,7 @@ h1 {
 
 .card__body {
   display: grid;
-  grid-template-columns: 92px minmax(0, 1fr);
+  grid-template-columns: clamp(96px, 22%, 120px) minmax(0, 1fr);
   gap: 18px;
   align-items: start;
   padding-top: 18px;
@@ -272,7 +258,7 @@ h1 {
 .card__role {
   margin-top: 8px;
   font-family: var(--sans);
-  font-size: 0.94rem;
+  font-size: 0.97rem;
   line-height: 1.45;
   color: var(--ink-2);
 }
@@ -292,7 +278,7 @@ h1 {
 .card__facts > div:last-child { border-bottom: 0; }
 
 .card__facts dt {
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-2);
@@ -301,7 +287,7 @@ h1 {
 
 .card__facts dd {
   font-family: var(--sans);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   line-height: 1.4;
 }
 
@@ -316,7 +302,7 @@ h1 {
 }
 
 .card__stub-note {
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-2);
@@ -336,7 +322,7 @@ h1 {
   justify-content: space-between;
   gap: 8px 20px;
   padding-block: 12px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--ink-2);
@@ -352,7 +338,7 @@ h1 {
   align-items: center;
   gap: 10px;
   margin-bottom: 16px;
-  font-size: 12px;
+  font-size: 12.5px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--ink-2);
@@ -388,7 +374,7 @@ h2 {
 .col > p:first-of-type { margin-top: 20px; }
 
 .note {
-  font-size: 0.96rem;
+  font-size: 1rem;
   line-height: 1.58;
   color: var(--ink-2);
   max-width: 62ch;
@@ -398,11 +384,37 @@ h2 {
   margin-top: 14px;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-  font-size: 10.5px;
-  letter-spacing: 0.05em;
-  line-height: 1.7;
+  font-size: 11.5px;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
   color: var(--ink-2);
 }
+
+.more { border-bottom: 1px solid var(--line); }
+.more + .fineprint { border-top: 0; padding-top: 10px; }
+
+.more summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  list-style: none;
+  cursor: pointer;
+  font-size: 11.5px;
+  letter-spacing: 0.05em;
+  color: var(--ink-2);
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after {
+  content: "+";
+  flex: none;
+  font-size: 15px;
+  line-height: 1;
+}
+.more[open] summary::after { content: "−"; }
+.more .cred { border-top: 0; }
+.more .cred li:last-child { border-bottom: 0; }
 
 /* gallery */
 
@@ -443,7 +455,7 @@ h2 {
 
 .photo figcaption {
   padding-top: 9px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   color: var(--ink-2);
 }
 
@@ -483,7 +495,7 @@ h2 {
 
 .cred__year {
   padding-top: 4px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   letter-spacing: 0.05em;
   color: var(--ink-2);
 }
@@ -509,7 +521,7 @@ h2 {
 
 .requests__n {
   padding-top: 5px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   letter-spacing: 0.05em;
   color: var(--ink-2);
 }
@@ -524,7 +536,7 @@ h2 {
 }
 
 .limits__title {
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--ink-2);
@@ -551,7 +563,7 @@ h2 {
 
 .limits__note {
   margin-top: 10px;
-  font-size: 0.93rem;
+  font-size: 0.96rem;
   line-height: 1.55;
   color: var(--ink-2);
   max-width: 60ch;
@@ -559,9 +571,26 @@ h2 {
 
 .limits__emergency {
   margin-top: 12px;
-  font-size: 10.5px;
-  color: var(--stamp);
+  font-size: 12.5px;
+  color: var(--stamp-deep);
 }
+
+.limits__help {
+  margin-top: 6px;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  line-height: 1.55;
+  color: var(--stamp-deep);
+}
+
+.limits__help a,
+.limits__emergency a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(156, 49, 35, 0.4);
+}
+.limits__help a:hover,
+.limits__emergency a:hover { border-color: currentColor; }
 
 /* hour table */
 
@@ -576,7 +605,7 @@ h2 {
   border-bottom: 1px solid var(--line);
   text-align: left;
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11.5px;
   font-weight: 400;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -587,7 +616,7 @@ h2 {
   padding: 14px 0;
   border-bottom: 1px dashed var(--line);
   vertical-align: top;
-  font-size: 0.99rem;
+  font-size: 1rem;
   line-height: 1.5;
 }
 
@@ -595,11 +624,11 @@ h2 {
   width: 66px;
   padding-right: 10px;
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--ink-2);
   white-space: nowrap;
 }
-.hour td:last-child { font-family: var(--sans); font-size: 0.95rem; }
+.hour td:last-child { font-family: var(--sans); font-size: 1rem; }
 
 .section .note + .note { margin-top: 12px; }
 
@@ -629,13 +658,26 @@ h2 {
 }
 
 .price__val {
-  font-size: 12.5px;
+  font-size: 13px;
   letter-spacing: 0.03em;
   color: var(--ink-2);
   white-space: nowrap;
 }
 
-.price li:first-child .price__val { color: var(--stamp); }
+.price li:first-child .price__val { color: var(--stamp-deep); }
+
+.midcta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 24px;
+}
+.midcta .mono {
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
 
 /* faq */
 
@@ -695,14 +737,14 @@ h2 {
 }
 
 .quote blockquote {
-  font-size: 1.04rem;
+  font-size: 1.05rem;
   line-height: 1.5;
   font-style: italic;
 }
 
 .quote figcaption {
   margin-top: 12px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   letter-spacing: 0.04em;
   color: var(--ink-2);
 }
@@ -711,9 +753,9 @@ h2 {
   display: inline-block;
   margin-left: 6px;
   padding: 1px 5px;
-  border: 1px solid rgba(172, 58, 43, 0.45);
-  color: var(--stamp);
-  font-size: 9.5px;
+  border: 1px solid rgba(156, 49, 35, 0.5);
+  color: var(--stamp-deep);
+  font-size: 10.5px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -742,6 +784,32 @@ h2 {
   font-size: 1rem;
 }
 
+.steps {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-family: var(--sans);
+  font-size: 0.97rem;
+  line-height: 1.45;
+}
+
+.steps__n {
+  padding-top: 3px;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--stamp);
+}
+
 .hours {
   display: grid;
   grid-template-columns: repeat(3, auto);
@@ -759,7 +827,7 @@ h2 {
 }
 
 .hours dt {
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-2);
@@ -767,7 +835,7 @@ h2 {
 
 .hours dd {
   font-family: var(--mono);
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 .ticket__stub {
@@ -781,7 +849,7 @@ h2 {
 }
 
 .ticket__label {
-  font-size: 10.5px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-2);
@@ -790,7 +858,7 @@ h2 {
 .ticket__stub .btn { width: 100%; }
 
 .ticket__hint {
-  font-size: 10.5px;
+  font-size: 11.5px;
   letter-spacing: 0.04em;
   color: var(--ink-2);
   text-align: center;
@@ -821,11 +889,55 @@ h2 {
 }
 
 .footer p {
-  max-width: 46ch;
-  font-size: 11px;
+  max-width: 50ch;
+  font-size: 12.5px;
   line-height: 1.6;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
 }
+
+/* ---------- mobile dock ---------- */
+
+.dock { display: none; }
+.dock[hidden] { display: none; }
+
+/* ---------- demo booking dialog ---------- */
+
+.book-dialog {
+  width: min(440px, calc(100% - 32px));
+  padding: 0;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--stamp);
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 30px 80px rgba(10, 18, 12, 0.45);
+}
+
+.book-dialog__inner { padding: 24px 24px 22px; }
+
+.book-dialog h2 {
+  margin-top: 10px;
+  font-size: 1.55rem;
+  max-width: 20ch;
+}
+
+.book-dialog p:not(.label) {
+  margin-top: 12px;
+  font-family: var(--sans);
+  font-size: 0.97rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.book-dialog .btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.book-dialog::backdrop {
+  background: rgba(18, 28, 21, 0.55);
+}
+
+body:has(.book-dialog[open]) { overflow: hidden; }
 
 /* ---------- focus ---------- */
 
@@ -839,12 +951,47 @@ summary:focus-visible,
 /* ---------- small screens ---------- */
 
 @media (max-width: 860px) {
-  .masthead__nav { display: none; }
-  .masthead__cta { margin-left: auto; }
+  .masthead__row {
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+  .masthead__nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 24px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(244, 236, 217, 0.16);
+    font-size: 12px;
+  }
 }
 
 @media (max-width: 600px) {
   .strip__inner { justify-content: flex-start; gap: 8px 22px; }
+
+  .dock {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -8px 24px rgba(45, 38, 20, 0.12);
+  }
+  .dock .btn { flex: none; }
+  .dock__note {
+    font-size: 10.5px;
+    letter-spacing: 0.05em;
+    line-height: 1.4;
+    color: var(--ink-2);
+  }
 
   .price li {
     display: block;
@@ -857,7 +1004,7 @@ summary:focus-visible,
 }
 
 @media (max-width: 480px) {
-  body { font-size: 16.5px; }
+  body { font-size: 17px; }
 
   .sheet {
     width: 100%;
@@ -866,21 +1013,27 @@ summary:focus-visible,
 
   .inner, .wrap { padding-inline: 22px; }
 
+  .masthead__nav { justify-content: space-between; gap: 10px; }
+
   .hero .inner { padding-block: 34px 36px; }
 
   .hero__actions { gap: 16px; }
   .hero__actions .btn { width: 100%; }
 
   .card__body {
-    grid-template-columns: 82px minmax(0, 1fr);
+    grid-template-columns: 96px minmax(0, 1fr);
     gap: 14px;
   }
   .card__name { font-size: 1.4rem; }
-  .card__facts > div { grid-template-columns: 70px minmax(0, 1fr); gap: 10px; }
+  .card__facts > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .card__facts dt { padding-top: 0; }
 
   .card__stub { margin-top: 18px; }
 
-  .cred li { grid-template-columns: 76px minmax(0, 1fr); gap: 10px; }
+  .cred li { grid-template-columns: 80px minmax(0, 1fr); gap: 10px; }
 
   .section { padding-block: 40px; }
   .section--last { padding-bottom: 48px; }
@@ -889,6 +1042,11 @@ summary:focus-visible,
   .ticket__stub { padding: 20px; }
 
   .footer { padding-block: 20px 38px; }
+}
+
+@media (max-width: 380px) {
+  .masthead__row { gap: 14px; }
+  .card__head span:last-child { display: none; }
 }
 
 @media (min-width: 900px) {
